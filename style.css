@@ -130,7 +130,7 @@ header {
     font-size: 1cqw;
 }
 .bike-card-header {
-    font-size: 
+     
 }
 
 .container {
@@ -170,13 +170,12 @@ header {
 .centering {
     text-align: center;
 
-    font-family: sans-serif;
-    font-size: 32px;
+    font-family: 'A1Graffiti', sans-serif;
+    font-size: 5cqw;
 }
 
 .cardcont {
     display: grid;
-    position: relative;
 
     grid-template-columns: 1fr 1fr 1fr 1fr;
 
@@ -184,18 +183,17 @@ header {
 
     max-width: 80%;
 
-    left: 10%;
+    margin-left: 2%;
+    margin-top: 3%;
+    
+    gap: 10vw;
 }
 
-.card {
-
-    position: absolute;
-
-    border-radius: 20%;
+.card1 {
 
     aspect-ratio: 2 / 3;
 
-    width: 10vw;
+    width: 15vw;
 
     overflow: hidden;
 
@@ -206,37 +204,50 @@ header {
 
     position: relative;
 
-    box-shadow: 0 0 20px 1px black;
+    box-shadow: 2px 2px 2px 2px gray;
 
-    top: 5%;
+    border-radius: 5px;
 
     transition:
         transform 0.25s ease,
         background-color 0.25s ease,
         color 0.25s ease;
+        rotate: 15deg;
 }
 
-.card:after {
-    position: absolute;
+.card2 {
 
-    inset: 0;
+    aspect-ratio: 2 / 3;
 
-    content: "";
+    width: 15vw;
 
-    z-index: 1;
+    overflow: hidden;
 
-    box-shadow: inset 0 0 20px 10px black;
-} 
+    display: flex;
 
-.card:hover {
-    cursor: pointer;
+    justify-content: center;
+    align-items: top;
+
+    position: relative;
+
+    box-shadow: 2px 2px 2px 2px gray;
+
+    border-radius: 5px;
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        color 0.25s ease;
+        rotate: -15deg;
+}
+
+.card1:hover, .card2:hover {
 
     transition: 0.3s ease;
 
     transform: scale(1.04) translateY(-3px);
 }
 .cardimg {
-    filter: blur(2px);
 
     box-shadow: inset 0 0 10px 10px black;
     
@@ -246,6 +257,39 @@ header {
     object-fit: cover;
 }
 
+.option-button {
+  width: 100%; 
+  height: 25%; 
+
+  background: transparent; 
+  border: none; 
+  border-bottom: 3px solid black; 
+
+  color: black;
+
+  font-size: 3.5cqw;
+  font-family: A1Graffiti, sans-serif;
+
+  text-align: left;
+
+}
+
+.option-button span {
+    margin-left: 22cqw;
+}
+
+.option-button:hover {
+    color: #10B981;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        color 0.25s ease;
+        transform: scale(1.04) translateY(-3px);
+
+}
 .cardtext {
     text-align: center; 
     
@@ -594,17 +638,3 @@ header {
 
     transform: scale(1.04) translateY(-3px);
 }
-
-
-/* ==================================================
-   BIKE PICKER
-   ================================================== */
-
-/* Bike picker styles go here */
-
-
-/* ==================================================
-   FOOTER
-   ================================================== */
-
-/* Footer styles go here */
