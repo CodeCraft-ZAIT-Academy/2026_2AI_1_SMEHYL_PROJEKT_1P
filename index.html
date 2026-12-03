@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/webp" href="Logo/Logo.webp" sizes="16x16">
     <script src="scripts/slider.js" defer></script> <!-- Defer - makes JS wait until the HTML elements exist -->
+    <script src="scripts/preview.js" defer></script>
     <title>A1 Customs</title>
 </head>
 
@@ -15,8 +16,8 @@
     <header>
         <a href="index.html" class="logo">{A1 Customs}</a>
         <div style="width: max-content; height: 55cqh; white-space: nowrap; margin-top: 25cqh">
-            <a class="header-button">contact us</a>
-            <a class="header-button">about us</a>
+            <a href="contact-us.html" class="header-button">contact us</a>
+            <a href="about-us.html" class="header-button">about us</a>
             <a href="bike-choose.html" class="header-button">configurator</a>
         </div>
     </header>
@@ -63,12 +64,13 @@
         </div>
             
         <div style="margin-top: 5cqw; height: 50cqh; display: flex; gap: 3cqw;">
-            <img src="/stock-bikes/2strokeshow.webp" alt="modified bike" style="width: 40%; height: 100%; object-fit: cover; margin-left: 5%; border-radius: 5px;">
+            <img src="/stock-bikes/stock2stroke.webp" id="preview" alt="modified bike" style="width: 40%; height: 100%; object-fit: cover; margin-left: 5%; border-radius: 5px;">
             <div style="height: 100%; width: 40%;">
-                <button class="option-button">Option 1 <span>></span></button>
-                <button class="option-button">Option 2 <span>></span></button>
-                <button class="option-button">Option 3 <span>></span></button>
-                <button class="option-button">Option 4 <span>></span></button>
+                
+                <button onclick="selectOption(this, 'stock-bikes/stock2stroke.webp')" class="option-button selected">Stock<span style="margin-left: 25cqw;">></span></button>
+                <button onclick="selectOption(this, 'stock-bikes/2strokeshow.webp')" class="option-button">Street<span style="margin-left: 23cqw">></span></button>
+                <button onclick="selectOption(this, 'stock-bikes/2strokehooligan.webp')" class="option-button">Hooligan <span style="margin-left: 19cqw;">></span></button>
+                <button onclick="selectOption(this, 'option4')" class="option-button">Race <span style="margin-left: 25.5cqw;">></span></button>
             </div>
 
         </div>

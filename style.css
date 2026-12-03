@@ -241,12 +241,23 @@ header {
         rotate: -15deg;
 }
 
-.card1:hover, .card2:hover {
+.card1:hover {
 
     transition: 0.3s ease;
 
     transform: scale(1.04) translateY(-3px);
+
+    rotate: 20deg;
 }
+
+.card2:hover {
+
+    transition: 0.3s ease;
+
+    transform: scale(1.04) translateY(-3px);
+    rotate: -20deg;
+}
+
 .cardimg {
 
     box-shadow: inset 0 0 10px 10px black;
@@ -274,12 +285,10 @@ header {
 
 }
 
-.option-button span {
-    margin-left: 22cqw;
-}
+
 
 .option-button:hover {
-    color: #23346A;
+    color: #4568C7;
 
     cursor: pointer;
 
@@ -290,6 +299,11 @@ header {
         transform: scale(1.04) translateY(-3px);
 
 }
+
+.option-button.selected {
+   color: #4568C7;
+}
+
 .cardtext {
     text-align: center; 
     
@@ -513,6 +527,48 @@ header {
     scroll-snap-align: start;
     height: 300px;
 }
+
+
+.modify-button {
+    display: grid;
+
+    margin: auto auto;
+
+    font-family: 'A1Graffiti', sans-serif;
+    font-size: 2cqw;
+    font-weight: 600;
+
+    background-color: transparent;
+
+    aspect-ratio: 17 / 8; 
+    width: 15vw; 
+    height: 5vw; 
+    margin-bottom: 2%; 
+    container-type: size; 
+    text-decoration: none; 
+    color: inherit; 
+    place-items: center;
+    border: none;
+    border-bottom: 3px solid black;
+    
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        color 0.25s ease;
+
+    
+}
+
+.modify-button:hover {
+    color: #4568C7;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+
+    transform: scale(1.04) translateY(-3px);
+}
+
 /* ==================================================
    BIKE COMPARISON SLIDER
    ================================================== */
@@ -587,54 +643,3 @@ header {
     pointer-events: none;
 }
 
-
-/* ==================================================
-   BUTTONS
-   ================================================== */
-
-.modify-button {
-    display: grid;
-
-    margin: auto auto;
-
-    border-radius: 10px;
-
-    font-family: sans-serif;
-    font-size: 1cqw;
-    font-weight: 600;
-
-    background-color: transparent;
-
-    box-shadow: 0 0px 5px 0px gray;
-
-    aspect-ratio: 17 / 8; 
-    width: 10vw; 
-    height: 5vw; 
-    border: 1px solid black; 
-    margin-bottom: 2%; 
-    container-type: size; 
-    text-decoration: none; 
-    color: inherit; 
-    place-items: center;
-    
-    
-    
-    transition:
-        transform 0.25s ease,
-        background-color 0.25s ease,
-        color 0.25s ease;
-
-    
-}
-
-.modify-button:hover {
-    color: black;
-
-    box-shadow: 0px 0px 8px 2px gray;
-
-    cursor: pointer;
-
-    transition: 0.3s ease;
-
-    transform: scale(1.04) translateY(-3px);
-}
